@@ -49,3 +49,7 @@ To customise the case, edit the dimensions in [src/model.mjs](src/model.mjs) and
 [Project export](src/project.mjs) combines the generated meshes with the [Bambu project template](src/bambu-template.json) and [A1 mini profile](src/a1-mini.json). No earlier case files are needed.
 
 Independent replacement design for the HyperX Cloud Alpha Wireless USB dongle.
+
+## Licence
+
+The original case design, printable model, source code and documentation are available under the [MIT License](LICENSE).
