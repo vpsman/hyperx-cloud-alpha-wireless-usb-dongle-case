@@ -1,0 +1,13 @@
+{
+  "name": "hyperx-cloud-alpha-wireless-usb-dongle-case",
+  "version": "2.4.0",
+  "private": true,
+  "scripts": {
+    "build": "node src/build.mjs",
+    "test": "npm run build && node src/verify.mjs"
+  },
+  "dependencies": {
+    "fflate": "0.8.4",
+    "manifold-3d": "4.0.0"
+  }
+}

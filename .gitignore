@@ -1,0 +1,5 @@
+node_modules/
+dist/
+*.gcode
+*.gcode.3mf
+.DS_Store
